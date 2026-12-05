@@ -1,4 +1,4 @@
-# Storage & Upload Time Estimator
+# Storage Estimator - Main Version
 
 ## Purpose
 
